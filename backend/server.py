@@ -305,6 +305,8 @@ async def get_products(category: Optional[str] = None):
 
 @api_router.get("/products/{slug}", response_model=Product)
 async def get_product(slug: str):
+    if slug == "umeed-craft":
+        slug = "umeed-heritage-tote"
     product = next((item for item in PRODUCTS if item["slug"] == slug), None)
     if not product:
         raise HTTPException(status_code=404, detail="Product not found")

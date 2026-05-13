@@ -3,8 +3,11 @@ export const navItems = [
   { label: "Shop", path: "/shop" },
   { label: "Tote Bags", path: "/category/tote-bags" },
   { label: "Artisans", path: "/meet-the-artisans" },
+  { label: "Sustainability", path: "/sustainability" },
   { label: "Impact", path: "/impact" },
   { label: "Gifting", path: "/corporate-gifting" },
+  { label: "Founder’s Note", path: "/founders-note" },
+  { label: "Collaborate", path: "/collaborate" },
   { label: "Contact", path: "/contact" },
 ];
 

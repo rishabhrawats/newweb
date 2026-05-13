@@ -240,7 +240,7 @@ blockquote { font-size: clamp(2.1rem, 4.2vw, 4.7rem); line-height: 1.05; margin:
   .mobile-menu-button { display: inline-flex !important; }
   .mobile-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; padding: 0 clamp(18px, 5vw, 64px) 16px; border-bottom: 1px solid var(--umeed-line); background: rgba(251, 248, 240, .96); position: sticky; top: 76px; z-index: 39; }
   .mobile-nav a { border: 1px solid var(--umeed-line); padding: 12px; font-weight: 800; }
-  .hero-section, .two-column, .gifting-section, .impact-strip, .category-hero, .product-detail, .site-footer { grid-template-columns: 1fr; }
+  .hero-section, .two-column, .movement-band, .gifting-section, .impact-strip, .category-hero, .product-detail, .site-footer { grid-template-columns: 1fr; }
   .hero-section__media { min-height: 44vh; order: 2; }
   .hero-section__content { order: 1; }
   .product-grid, .artisan-grid, .artisan-grid--wide { grid-template-columns: repeat(2, minmax(0, 1fr)); }
